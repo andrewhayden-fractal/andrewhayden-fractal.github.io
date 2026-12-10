@@ -1,10 +1,15 @@
 ---
-title: &nbsp;
+
+layout: splash
+title: ""
+header:
+  overlay_color: "#101820"
+  overlay_filter: "0.5"
+  overlay_image: /assets/images/header-bg.jpg
+excerpt: "Networking · Systems Administration · Cybersecurity"
+
 ---
 
-# Andrew | IT & Infrastructure
-
-**Networking · Systems Administration · Cybersecurity**
 
 Welcome to my technical portfolio.
 

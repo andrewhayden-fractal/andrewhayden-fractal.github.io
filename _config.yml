@@ -29,7 +29,12 @@ unpublished         : false
 
 # Theme
 remote_theme: "mmistakes/minimal-mistakes@4.28.1"
-description: [Andrew Hayden's Portfolio]
+
+# Stuff
+title: "Andrew Hayden"
+subtitle: "IT & Infrastructure"
+name: "Andrew Hayden"
+description: "Networking, Systems Administration & Cybersecurity"
 
 # Plugins
 whitelist           : []
