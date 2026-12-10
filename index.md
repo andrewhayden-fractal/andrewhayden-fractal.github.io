@@ -23,12 +23,6 @@ I'm a Computer Information Systems student at Husson University developing pract
 
 ---
 
-## My Toolkik
-### GNS3
-[gns3.com](https://www.gns3.com)
-My preferred weapon of choice. GNS3 is a free and open source network emulation and tester for virtual and real networks. I have run this software on everything from an old laptop, to my gaming PC, to real server infrastructure running Proxmox.
-
-
 ## Featured Projects
 
 ### Enterprise Network Infrastructure
@@ -65,6 +59,11 @@ _Topics: SIEM, IDS, log analysis, network traffic inspection._
 | Documentation     | Git, Markdown, Mermaid    |
 
 _Technologies listed represent tools I work with or am developing experience in._
+
+## Of Particular Note:
+### GNS3
+[gns3.com](https://www.gns3.com)
+My preferred weapon of choice. GNS3 is a free and open source network emulation and tester for virtual and real networks. I have run this software on everything from an old laptop, to my gaming PC, to real server infrastructure running Proxmox.
 
 ---
 
