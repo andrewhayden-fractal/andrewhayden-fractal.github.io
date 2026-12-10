@@ -7,7 +7,7 @@ Welcome to my technical portfolio.
 I'm a Computer Information Systems student developing practical skills in network engineering, systems administration, and cybersecurity. This website documents my technical projects, laboratory environments, experiments, and continued professional development.
 
 ---
-## Areas of Interest
+## Areas of Focus
 
 - **Network Engineering:** Routing, switching, VLANs, network architecture, and troubleshooting.
     
@@ -20,7 +20,8 @@ I'm a Computer Information Systems student developing practical skills in networ
 ## My Projects
 ### GNS3
 [gns3.com]()
-My preferred weapon of choice. GNS3
+
+My preferred weapon of choice. GNS3  
 ## Featured Projects
 
 ### Enterprise Network Infrastructure
@@ -72,9 +73,9 @@ I believe that understanding how systems work—and how they fail—is essential
 
 Interested in discussing infrastructure, networking, or cybersecurity?
 
-- **GitHub:** [@YOUR_USERNAME](https://github.com/YOUR_USERNAME)
+- **GitHub:** [@andrewhayden-fractal](https://github.com/andrewhayden-fractal)
     
-- **LinkedIn:** [Your LinkedIn Profile](YOUR_LINKEDIN_URL)
+- **LinkedIn:** [Andrew Hayden](https://www.linkedin.com/in/andrew-hayden-91703830b/)
     
 - **Resume:** [View my resume](resume.pdf)
     
