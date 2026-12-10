@@ -10,9 +10,6 @@ excerpt: "Networking · Systems Administration · Cybersecurity"
 
 ---
 
-
-Welcome to my technical portfolio.
-
 I'm a Computer Information Systems student at Husson University developing practical skills in network engineering, systems administration, and cybersecurity. This website documents my technical projects, laboratory environments, experiments, and continued professional development.
 
 ---
