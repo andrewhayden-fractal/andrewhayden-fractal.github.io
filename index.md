@@ -17,27 +17,28 @@ I'm a Computer Information Systems student developing practical skills in networ
 
 ---
 
-## My Projects
+## My Toolkik
 ### GNS3
-[gns3.com]()
+[gns3.com](https://www.gns3.com)
+My preferred weapon of choice. GNS3 is a free and open source network emulation and tester for virtual and real networks. I have run this software on everything from an old laptop, to my gaming PC, to real server infrastructure running Proxmox.
 
-My preferred weapon of choice. GNS3  
+
 ## Featured Projects
 
 ### Enterprise Network Infrastructure
-
+_(In Progress...)_
 Designing and implementing simulated enterprise networks using GNS3, Cisco IOS, and OPNsense.
 
 _Topics: VLANs, routing, switching, DHCP, DNS, firewall policies._
 
 ### Network Operations & Monitoring
-
+_(In Progress...)_
 Building a network monitoring environment to explore infrastructure visibility, alerting, and troubleshooting.
 
 _Topics: SNMP, Syslog, LibreNMS, network diagnostics._
 
 ### Security Monitoring Laboratory
-
+_(In Progress...)_
 Developing a security monitoring environment with Linux and Windows endpoints.
 
 _Topics: SIEM, IDS, log analysis, network traffic inspection._
