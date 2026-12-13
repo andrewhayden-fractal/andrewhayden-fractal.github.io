@@ -16,14 +16,14 @@ I'm a Computer Information Systems student at Husson University developing pract
 ## Areas of Focus
 
 <div class="topic-grid" markdown="0">
-<div class="project-card" markdown="1">
+<div class="topic-card" markdown="1">
 **Network Engineering:** 
 Routing, switching, VLANs, network architecture, and troubleshooting.
 </div>
-<div class="project-card" markdown="1">
+<div class="topic-card" markdown="1">
 **Systems Administration:** Linux, Windows Server, virtualization, and infrastructure management.
 </div>
-<div class="project-card" markdown="1">
+<div class="topic-card" markdown="1">
 **Cybersecurity:** Network security, threat detection, security monitoring, and incident response.
 </div>
 </div>
@@ -33,9 +33,9 @@ Routing, switching, VLANs, network architecture, and troubleshooting.
 ## Featured Projects
 ### Enterprise Network Infrastructure
 _(In Progress...)_
-Designing and implementing simulated enterprise networks using GNS3, Cisco IOS, and OPNsense.
+Designing and implementing simulated enterprise networks using GNS3, Cisco IOS, and VLANs.
 
-_Topics: VLANs, routing, switching, DHCP, DNS, firewall policies._
+_Topics: VLANs, routing, switching, DHCP, DNS._
 
 [Explore my projects →](projects.md)
 
