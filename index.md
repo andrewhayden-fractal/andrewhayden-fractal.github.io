@@ -8,31 +8,6 @@ header:
   overlay_image: /assets/images/header-bg.jpg
 excerpt: "Networking · Systems Administration · Cybersecurity"
 
-.section-heading {
-    text-align: center;
-    margin: 2rem auto;
-}
-
-.topic-grid {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 1.5rem;
-    margin: 2rem 0;
-}
-
-.topic-card {
-    padding: 1.5rem;
-    border: 1px solid #ddd;
-    border-radius: 12px;
-    background: var(--global-card-bg, #fff);
-}
-
-@media (max-width: 768px) {
-    .project-grid {
-        grid-template-columns: 1fr;
-    }
-}
-
 ---
 
 I'm a Computer Information Systems student at Husson University developing practical skills in network engineering, systems administration, and cybersecurity. This website documents my technical projects, laboratory environments, experiments, and continued professional development.
