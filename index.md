@@ -8,9 +8,6 @@ header:
   overlay_image: /assets/images/header-bg.jpg
 excerpt: "Networking · Systems Administration · Cybersecurity"
 
-layout: single
-classes: wide
-
 .section-heading {
     text-align: center;
     margin: 2rem auto;
