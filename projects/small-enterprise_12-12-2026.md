@@ -1,7 +1,7 @@
 ---
 title: "Small Enterprise Network"
 layout: single
-permalink: projects/small-enterprise_12-12-2026.md
+permalink: projects/small-enterprise_12-12-2026
 classes: wide
 excerpt: "A simulated enterprise network built with GNS3, featuring VLAN segmentation, inter-VLAN routing, DHCP, and DNS."
 header:
