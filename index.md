@@ -43,6 +43,7 @@ Routing, switching, VLANs, network architecture, and troubleshooting.
       A GNS3-based enterprise network featuring
       VLAN segmentation, router-on-a-stick,
       DHCP, and DNS.
+      <br>
       <a href="projects/small-enterprise_12-12-2026.md">
         Project Overview →
       </a><br>
