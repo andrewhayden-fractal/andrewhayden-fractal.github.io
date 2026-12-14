@@ -31,11 +31,33 @@ Routing, switching, VLANs, network architecture, and troubleshooting.
 ---
 
 ## Featured Projects
-### Enterprise Network Infrastructure
-_(In Progress...)_
-Designing and implementing simulated enterprise networks using GNS3, Cisco IOS, and VLANs.
 
-_Topics: VLANs, routing, switching, DHCP, DNS._
+<div class="project-grid" >
+
+  <div class="project-card" markdown="1">
+    <h3>Small Enterprise Network</h3>
+    ![GNS3](https://img.shields.io/badge/Platform-GNS3-blue)
+    ![Cisco](https://img.shields.io/badge/Networking-Cisco%20IOS-049fd9)
+    ![Status](https://img.shields.io/badge/Status-In%20Progress-orange)
+    <p>
+      A GNS3-based enterprise network featuring
+      VLAN segmentation, router-on-a-stick,
+      DHCP, and DNS.
+    </p>
+    <p>
+      <a href="projects/small-enterprise_12-12-2026.md">
+        Project Overview →
+      </a>
+    </p>
+    <p>
+      <a href="https://github.com/andrewhayden-fractal/small-enterprise-network_12-12-2026">
+        GitHub Repository →
+      </a>
+    </p>
+  </div>
+
+</div>
+
 
 [Explore my projects →](projects.md)
 
