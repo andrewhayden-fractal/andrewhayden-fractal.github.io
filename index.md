@@ -34,22 +34,18 @@ Routing, switching, VLANs, network architecture, and troubleshooting.
 
 <div class="project-grid" >
 
-  <div class="project-card" markdown="1">
+  <div class="project-card">
     <h3>Small Enterprise Network</h3>
-    ![GNS3](https://img.shields.io/badge/Platform-GNS3-blue)
-    ![Cisco](https://img.shields.io/badge/Networking-Cisco%20IOS-049fd9)
-    ![Status](https://img.shields.io/badge/Status-In%20Progress-orange)
+    <a><img src="https://img.shields.io/badge/Platform-GNS3-blue"></a>
+    <a><img src="https://img.shields.io/badge/Networking-Cisco%20IOS-049fd9"></a>
+    <a><img src="https://img.shields.io/badge/Status-In%20Progress-orange"></a>
     <p>
       A GNS3-based enterprise network featuring
       VLAN segmentation, router-on-a-stick,
       DHCP, and DNS.
-    </p>
-    <p>
       <a href="projects/small-enterprise_12-12-2026.md">
         Project Overview →
-      </a>
-    </p>
-    <p>
+      </a><br>
       <a href="https://github.com/andrewhayden-fractal/small-enterprise-network_12-12-2026">
         GitHub Repository →
       </a>
@@ -59,7 +55,7 @@ Routing, switching, VLANs, network architecture, and troubleshooting.
 </div>
 
 
-[Explore my projects →](projects.md)
+### [Explore all my projects →](projects.md)
 
 
 ---
