@@ -1,3 +1,14 @@
+---
+title: "Small Enterprise Network"
+layout: single
+permalink: projects/small-enterprise_12-12-2026.md
+classes: wide
+excerpt: "A simulated enterprise network built with GNS3, featuring VLAN segmentation, inter-VLAN routing, DHCP, and DNS."
+header:
+  overlay_image: assets/images/projects/small-enterprise/topology.png
+  overlay_filter: 0.4
+---
+
 # Small Enterprise Network
 
 **Enterprise Network Design, VLAN Segmentation & Infrastructure Services**
@@ -5,6 +16,9 @@
 ![GNS3](https://img.shields.io/badge/Platform-GNS3-blue)
 ![Cisco](https://img.shields.io/badge/Networking-Cisco%20IOS-049fd9)
 ![Status](https://img.shields.io/badge/Status-In%20Progress-orange)
+
+[Full Project Repo →](https://github.com/andrewhayden-fractal/small-enterprise-network_12-12-2026)
+
 
 ## Overview
 This project involves the design and implementation of a simulated small enterprise network using GNS3.
