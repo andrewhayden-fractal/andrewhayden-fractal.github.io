@@ -7,6 +7,11 @@
 
 Motivated Computer Information Systems student with hands-on experience in customer service, technology operations and digital media and a strong foundation in technical problem-solving, communication, and teamwork. Skilled in assessing customer needs, recommending appropriate solutions, operating digital equipment and software. Has a strong commitment to continuous learning and applying technical skills to practical challenges.
 
+## Certifications & Professional Credentials
+CompTIA Competency in IT Hardware and Network Support | CompTIA | December 2026
+https://certification.testout.com/verifycert/6-2C6-2A53E7
+
+
 ## Education
 
 ### Husson University — Bangor, ME

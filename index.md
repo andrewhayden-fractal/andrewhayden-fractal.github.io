@@ -44,7 +44,7 @@ Routing, switching, VLANs, network architecture, and troubleshooting.
       VLAN segmentation, router-on-a-stick,
       DHCP, and DNS.
       <br>
-      <a href="projects/small-enterprise_12-12-2026.md">
+      <a href="projects/small-enterprise_12-12-2026">
         Project Overview →
       </a><br>
       <a href="https://github.com/andrewhayden-fractal/small-enterprise-network_12-12-2026">
@@ -56,7 +56,7 @@ Routing, switching, VLANs, network architecture, and troubleshooting.
 </div>
 
 
-### [Explore all my projects →](projects.md)
+### [Explore all my projects →](my-projects)
 
 
 ---
