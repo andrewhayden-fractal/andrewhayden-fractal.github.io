@@ -55,9 +55,7 @@ Routing, switching, VLANs, network architecture, and troubleshooting.
 
 </div>
 
-
-### [Explore all my projects →](my-projects)
-
+<!-- ### [Explore all my projects →](my-projects) -->
 
 ---
 
